@@ -27,3 +27,12 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
